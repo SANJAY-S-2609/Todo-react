@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Todo-react/static/css/main.393afdc7.css",
+    "main.js": "/Todo-react/static/js/main.0f12430a.js",
+    "static/js/453.da735b4c.chunk.js": "/Todo-react/static/js/453.da735b4c.chunk.js",
+    "index.html": "/Todo-react/index.html",
+    "main.393afdc7.css.map": "/Todo-react/static/css/main.393afdc7.css.map",
+    "main.0f12430a.js.map": "/Todo-react/static/js/main.0f12430a.js.map",
+    "453.da735b4c.chunk.js.map": "/Todo-react/static/js/453.da735b4c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.393afdc7.css",
+    "static/js/main.0f12430a.js"
+  ]
+}

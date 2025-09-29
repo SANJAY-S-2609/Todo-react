@@ -12,15 +12,8 @@ const TodoHtml = () => {
     if (!task) return alert("Task name required!");
     const newTask = { task, difficulty, startDate, dueDate, status: "Pending" };
     setTasks([...tasks, newTask]);
-    clearForm();
   };
 
-  const clearForm = () => {
-    setTask("");
-    setDifficulty("Medium");
-    setStartDate("");
-    setDueDate("");
-  };
 
   const deleteTask = (index) => {
     setTasks(tasks.filter((_, i) => i !== index));
@@ -63,8 +56,8 @@ const TodoHtml = () => {
         <input type="date" value={startDate} onChange={(e) => setStartDate(e.target.value)} />
         <input type="date" value={dueDate} onChange={(e) => setDueDate(e.target.value)} />
 
-        <button id="btn" onClick={AddTask}>Add</button>
-        <button onClick={clearForm}>Clear</button>
+        <button id="add" style={{display:"inline-block",width:"1000px"}} onClick={AddTask}>Add</button>
+        
       </div>
 
       <div>
